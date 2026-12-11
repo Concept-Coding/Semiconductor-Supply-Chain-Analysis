@@ -22,6 +22,24 @@ The dashboard is divided into four pages:
 3. **Supplier Analysis** – Looks at the leading suppliers for each selected country and their respective import shares.
 4. **Data & Methodology** – Explains the dataset, preparation process, calculations and limitations of the analysis.
 
+## Dashboard Preview
+
+### 1. Global Overview
+
+![Global Overview](screenshots/global-overview.png)
+
+### 2. Supplier Dependency & Risk
+
+![Supplier Dependency & Risk](screenshots/supplier-dependency-risk.png)
+
+### 3. Supplier Analysis
+
+![Supplier Analysis](screenshots/supplier-analysis.png)
+
+### 4. Data & Methodology
+
+![Data & Methodology](screenshots/data-methodology.png)
+
 ## Dataset Overview
 
 - **Product:** Electronic Integrated Circuits (HS 8542)
@@ -54,6 +72,7 @@ There are a few limitations worth keeping in mind when looking at the results:
 ## Repository Contents
 
 - `Semiconductor_Supply_Chain_Analysis.pbix` – The Power BI dashboard.
+- `screenshots/` – Images of all four dashboard pages.
 - `README.md` – Project overview and documentation.
 
 ## A Note
